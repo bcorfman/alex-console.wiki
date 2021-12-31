@@ -1,0 +1,4 @@
+- Separate Python "engine" from GUI
+- Develop as Linux/Mac only via curses; concentrate on game ideas only
+- Cocos Creator and Tiled for GUI?
+- Typescript for game engine?
